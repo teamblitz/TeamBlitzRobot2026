@@ -70,7 +70,7 @@ public class Shooter extends SubsystemBase {
     // System.out.println("velocity: " + velocity);
     return velocity;
   }
-
+// Hello I am a new coder -thebreadman
   /**
    * Gets the required Rotations per second of a wheel based on a velocity
    *
@@ -85,7 +85,7 @@ public class Shooter extends SubsystemBase {
     RPS = (((velocity) * gearRatio) / (Math.PI * wheelDiameter));
     return RPS;
   }
-
+//Hello I am also new -AuraMogger
   /**
    * Constructs a velocity voltage object to be sent to a talonFX based off of rotations per second
    *
