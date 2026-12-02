@@ -22,12 +22,13 @@ public class ShooterIOKraken implements ShooterIO {
 
   public final CANcoder absoluteEncoderShooter;
 
+  // "toaster" - Caleb
   /*
    * Creates new shooters called:
    * rightshooter,
    * leftshooter,
    * feeder,
-   * and sets ID values to these moters.
+   * and sets ID values to these moters. " <- bens mistake" 
    */
   public ShooterIOKraken() {
     rightShooter = new TalonFX(RIGHT_SHOOTER_ID);

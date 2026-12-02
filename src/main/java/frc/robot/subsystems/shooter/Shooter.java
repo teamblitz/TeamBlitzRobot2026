@@ -19,7 +19,7 @@ public class Shooter extends SubsystemBase {
 
   private final ShooterIO io;
   private final Drive drive;
-
+  // "Bread tends to be a good snack until brain damage sets in?" - Caleb
   private final ShooterInputsAutoLogged inputs = new ShooterInputsAutoLogged();
 
   public Shooter(ShooterIO io, Drive drive) {
@@ -70,7 +70,8 @@ public class Shooter extends SubsystemBase {
     // System.out.println("velocity: " + velocity);
     return velocity;
   }
-// Hello I am a new coder -thebreadman
+
+  // Hello I am a new coder -thebreadman
   /**
    * Gets the required Rotations per second of a wheel based on a velocity
    *
@@ -85,7 +86,8 @@ public class Shooter extends SubsystemBase {
     RPS = (((velocity) * gearRatio) / (Math.PI * wheelDiameter));
     return RPS;
   }
-//Hello I am also new -AuraMogger
+
+  // Hello I am also new -AuraMogger
   /**
    * Constructs a velocity voltage object to be sent to a talonFX based off of rotations per second
    *
@@ -212,9 +214,9 @@ public class Shooter extends SubsystemBase {
    * @return the command
    */
   public Command newShoot() {
-    double sspeed = 0.70;
+    double sspeed = 0.216;
     return sequence(
-            runOnce(() -> io.setShooterSpeed(sspeed)), // 0.18 speed for both for endless cycle
+            runOnce(() -> io.setShooterSpeed(sspeed)), // 0.216 speed for both for endless cycle
             Commands.waitSeconds(2),
             runOnce(() -> io.setFeederSpeed(-1 * sspeed)),
             idle())
