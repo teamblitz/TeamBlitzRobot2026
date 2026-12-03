@@ -214,7 +214,7 @@ public class Shooter extends SubsystemBase {
    * @return the command
    */
   public Command newShoot() {
-    double sspeed = 0.216;
+    double sspeed = 0.2;
     return sequence(
             runOnce(() -> io.setShooterSpeed(sspeed)), // 0.216 speed for both for endless cycle
             Commands.waitSeconds(2),

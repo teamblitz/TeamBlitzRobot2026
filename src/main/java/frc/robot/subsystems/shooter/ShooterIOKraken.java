@@ -28,7 +28,7 @@ public class ShooterIOKraken implements ShooterIO {
    * rightshooter,
    * leftshooter,
    * feeder,
-   * and sets ID values to these moters. " <- bens mistake" 
+   * and sets ID values to these moters. " <- bens mistake"
    */
   public ShooterIOKraken() {
     rightShooter = new TalonFX(RIGHT_SHOOTER_ID);
